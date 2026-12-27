@@ -13,3 +13,5 @@ archives of the [releases](https://github.com/kairolang/kairo/releases). To remo
 
 The manifest is generated for each release; report problems in the
 [Kairo repository](https://github.com/kairolang/kairo/issues).
+
+A workflow updates the manifest after each Kairo release. GitHub turns its schedule off after 60 days without activity; to start it by hand, open the Actions tab, pick `update`, enable it if it is off, and choose "Run workflow".
